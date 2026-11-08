@@ -1,0 +1,25 @@
+# Line-ending policy. Git stores everything as LF; this only controls
+# what interpreters see and what gets checked out locally.
+* text=auto eol=lf
+
+# Must be LF: a CRLF shebang line breaks the interpreter on Linux.
+*.sh text eol=lf
+*.py text eol=lf
+
+# PowerShell is authored and run on Windows; keep native CRLF.
+*.ps1 text eol=crlf
+*.psm1 text eol=crlf
+*.psd1 text eol=crlf
+
+# Never touch binaries.
+*.mid binary
+*.midi binary
+*.png binary
+*.jpg binary
+*.jpeg binary
+*.gif binary
+*.pdf binary
+*.zip binary
+*.wav binary
+*.aif binary
+*.aiff binary
